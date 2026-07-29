@@ -114,6 +114,7 @@ delay=$(rand_int 15) # 随机延迟（单位：0.1秒，此处生成1~15）
 如果您觉得本项目对您有帮助，可以扫下面的赞赏码支持一下，您的鼓励是我持续更新的动力！
 
 <img src="https://wkphoto.bj.bcebos.com/d009b3de9c82d158eccd14ea900a19d8bc3e4219.jpg" alt="赞赏码" width="200" />
+<img src="https://wkphoto.bj.bcebos.com/d439b6003af33a873cc74d41d65c10385243b5c7.jpg" alt="赞赏码" width="200" />
 ---
 
 Enjoy! 🎉
